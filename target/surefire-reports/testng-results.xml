@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[CONT_002Test method started]]>
+    </line>
+    <line>
+      <![CDATA[LE_002Test method started]]>
+    </line>
+    <line>
+      <![CDATA[LE_003Test method started]]>
+    </line>
+    <line>
+      <![CDATA[CONT_002 Test method executed successfully]]>
+    </line>
+    <line>
+      <![CDATA[LE_002 Test method executed successfully]]>
+    </line>
+    <line>
+      <![CDATA[LE_003 Test method executed successfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-09-17T09:50:55 IST" name="Suite" finished-at="2025-09-17T09:51:49 IST" duration-ms="53530">
+    <groups>
+      <group name="regression">
+        <method signature="TC_003.LE_003()[pri:0, instance:testRepo.TC_003@13c9d689]" name="LE_003" class="testRepo.TC_003"/>
+        <method signature="TC_005.CONT_002()[pri:0, instance:testRepo.TC_005@6771beb3]" name="CONT_002" class="testRepo.TC_005"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="TC_003.LE_003()[pri:0, instance:testRepo.TC_003@13c9d689]" name="LE_003" class="testRepo.TC_003"/>
+      </group> <!-- smoke -->
+      <group name="sanity">
+        <method signature="TC_002.LE_002()[pri:0, instance:testRepo.TC_002@3754a4bf]" name="LE_002" class="testRepo.TC_002"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-09-17T09:50:55 IST" name="Test" finished-at="2025-09-17T09:51:49 IST" duration-ms="53530">
+      <class name="testRepo.TC_005">
+        <test-method is-config="true" signature="dbConnection()[pri:0, instance:testRepo.TC_005@6771beb3]" started-at="2025-09-17T09:50:55 IST" name="dbConnection" finished-at="2025-09-17T09:50:55 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dbConnection -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:testRepo.TC_005@6771beb3]" started-at="2025-09-17T09:50:55 IST" name="launchBrowser" finished-at="2025-09-17T09:51:00 IST" duration-ms="4555" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:testRepo.TC_005@6771beb3]" started-at="2025-09-17T09:51:00 IST" name="loginOperation" finished-at="2025-09-17T09:51:08 IST" duration-ms="8063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="CONT_002()[pri:0, instance:testRepo.TC_005@6771beb3]" started-at="2025-09-17T09:51:08 IST" name="CONT_002" finished-at="2025-09-17T09:51:44 IST" duration-ms="35922" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[CONT_002Test method started]]>
+            </line>
+            <line>
+              <![CDATA[CONT_002 Test method executed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- CONT_002 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:testRepo.TC_005@6771beb3]" started-at="2025-09-17T09:51:44 IST" name="logoutOperation" finished-at="2025-09-17T09:51:48 IST" duration-ms="3723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testRepo.TC_005@6771beb3]" started-at="2025-09-17T09:51:48 IST" name="closeBrowser" finished-at="2025-09-17T09:51:48 IST" duration-ms="575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="closeDBConnection()[pri:0, instance:testRepo.TC_005@6771beb3]" started-at="2025-09-17T09:51:49 IST" name="closeDBConnection" finished-at="2025-09-17T09:51:49 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDBConnection -->
+      </class> <!-- testRepo.TC_005 -->
+      <class name="testRepo.TC_003">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:testRepo.TC_003@13c9d689]" started-at="2025-09-17T09:50:55 IST" name="launchBrowser" finished-at="2025-09-17T09:51:00 IST" duration-ms="4774" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:testRepo.TC_003@13c9d689]" started-at="2025-09-17T09:51:00 IST" name="loginOperation" finished-at="2025-09-17T09:51:09 IST" duration-ms="8919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="LE_003()[pri:0, instance:testRepo.TC_003@13c9d689]" started-at="2025-09-17T09:51:09 IST" name="LE_003" finished-at="2025-09-17T09:51:44 IST" duration-ms="35021" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[LE_003Test method started]]>
+            </line>
+            <line>
+              <![CDATA[LE_003 Test method executed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_003 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:testRepo.TC_003@13c9d689]" started-at="2025-09-17T09:51:44 IST" name="logoutOperation" finished-at="2025-09-17T09:51:48 IST" duration-ms="3925" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testRepo.TC_003@13c9d689]" started-at="2025-09-17T09:51:48 IST" name="closeBrowser" finished-at="2025-09-17T09:51:49 IST" duration-ms="637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testRepo.TC_003 -->
+      <class name="testRepo.TC_002">
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:testRepo.TC_002@3754a4bf]" started-at="2025-09-17T09:50:55 IST" name="launchBrowser" finished-at="2025-09-17T09:51:01 IST" duration-ms="5360" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginOperation()[pri:0, instance:testRepo.TC_002@3754a4bf]" started-at="2025-09-17T09:51:01 IST" name="loginOperation" finished-at="2025-09-17T09:51:09 IST" duration-ms="8096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginOperation -->
+        <test-method signature="LE_002()[pri:0, instance:testRepo.TC_002@3754a4bf]" started-at="2025-09-17T09:51:09 IST" name="LE_002" finished-at="2025-09-17T09:51:44 IST" duration-ms="35145" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[LE_002Test method started]]>
+            </line>
+            <line>
+              <![CDATA[LE_002 Test method executed successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- LE_002 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:testRepo.TC_002@3754a4bf]" started-at="2025-09-17T09:51:44 IST" name="logoutOperation" finished-at="2025-09-17T09:51:48 IST" duration-ms="4098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testRepo.TC_002@3754a4bf]" started-at="2025-09-17T09:51:48 IST" name="closeBrowser" finished-at="2025-09-17T09:51:49 IST" duration-ms="593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testRepo.TC_002 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
